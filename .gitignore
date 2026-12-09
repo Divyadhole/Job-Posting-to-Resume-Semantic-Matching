@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+data/raw/
+data/train_pairs.jsonl.gz
+models/*.npz
+models/corpus_base_embeddings.npy
+.DS_Store
+.env

@@ -1,0 +1,8 @@
+{
+  "epochs": 8,
+  "train_pairs": 22800,
+  "val_pairs": 1200,
+  "val_recall_at_1_base": 0.7816666666666666,
+  "val_recall_at_1_trained": 0.7975,
+  "final_loss": 0.161636846453956
+}

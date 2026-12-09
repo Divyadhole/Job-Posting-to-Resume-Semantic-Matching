@@ -1,0 +1,920 @@
+{"query_id": "q01", "job_id": "3691795980", "grade": 1, "reason": "Data pipeline engineer, adjacent role.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q01", "job_id": "3693044380", "grade": 2, "reason": "Quantitative pricing analyst running price tests and forecasting, closely related.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q01", "job_id": "3693045413", "grade": 1, "reason": "BI engineer building cloud BI platform, adjacent.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q01", "job_id": "3693047619", "grade": 0, "reason": "Sales development rep, unrelated.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q01", "job_id": "3693051916", "grade": 1, "reason": "BI developer lead with SSIS/SSAS, adjacent data role.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q01", "job_id": "3693053544", "grade": 2, "reason": "Senior analyst doing demand forecasting, closely related.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q01", "job_id": "3693586581", "grade": 0, "reason": "Oilfield field engineer, unrelated.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q01", "job_id": "3693588213", "grade": 0, "reason": "Field marketing director, unrelated.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q01", "job_id": "3694106612", "grade": 0, "reason": "Route sales, unrelated.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q01", "job_id": "3697379720", "grade": 1, "reason": "Revenue operations analyst, adjacent business role.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q01", "job_id": "3697381662", "grade": 0, "reason": "Mainframe data-masking developer, different occupation.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q01", "job_id": "3697384045", "grade": 1, "reason": "Actuarial role, quantitative but different credentials.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q01", "job_id": "3699053978", "grade": 1, "reason": "Bioinformatics scientist, requires domain expertise.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q01", "job_id": "3699086269", "grade": 1, "reason": "Data engineering lead role, related but not data science.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q01", "job_id": "3701316714", "grade": 1, "reason": "Python specialist in weapons engineering, transferable only.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q01", "job_id": "3701327313", "grade": 1, "reason": "Healthcare revenue-cycle analytics with SAS, adjacent analyst role.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q01", "job_id": "3749350256", "grade": 1, "reason": "Data engineer doing dbt ETL, adjacent.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q01", "job_id": "3749360141", "grade": 2, "reason": "Data scientist role but requires LLM experience and more seniority.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q01", "job_id": "3749373575", "grade": 1, "reason": "BI engineer with experimentation analysis, adjacent role.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q01", "job_id": "3753083913", "grade": 1, "reason": "Pricing analyst, adjacent analytics role.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q01", "job_id": "3754503506", "grade": 1, "reason": "Entry BI/analytics support role, adjacent.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q01", "job_id": "3754761827", "grade": 0, "reason": "Fullstack software engineer, different occupation.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q01", "job_id": "3755587838", "grade": 1, "reason": "Snowflake data management/admin, not modeling or analysis.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q01", "job_id": "3756105173", "grade": 1, "reason": "Big data ML developer needing 7-10 yrs software leadership.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q01", "job_id": "3756154755", "grade": 1, "reason": "Revenue operations manager, adjacent analytics role.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q01", "job_id": "3757438676", "grade": 1, "reason": "Business analyst with some statistics, lower-level adjacent role.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q01", "job_id": "3757450341", "grade": 1, "reason": "Supply chain reporting analyst, adjacent.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q01", "job_id": "3757470595", "grade": 2, "reason": "Python data scientist on forecasting/anomaly code, closely related.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q01", "job_id": "3757481801", "grade": 0, "reason": "Bench lab scientist, different occupation.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q01", "job_id": "3757485222", "grade": 1, "reason": "Data architect, adjacent data role.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q01", "job_id": "3757490630", "grade": 3, "reason": "Data scientist role matching candidate's skills.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q01", "job_id": "3757700106", "grade": 0, "reason": "DevOps infrastructure, different occupation.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q01", "job_id": "3757702556", "grade": 0, "reason": "Sales account executive, unrelated.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q01", "job_id": "3757723649", "grade": 0, "reason": "Budget analyst, different occupation.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q02", "job_id": "3691795980", "grade": 1, "reason": "Data engineer, adjacent.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q02", "job_id": "3693045413", "grade": 1, "reason": "BI engineer on AWS, adjacent.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q02", "job_id": "3693049439", "grade": 1, "reason": "Full stack engineer, adjacent software role.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q02", "job_id": "3693051916", "grade": 0, "reason": "BI developer lead, different occupation.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q02", "job_id": "3693054429", "grade": 0, "reason": "ServiceNow engineer, different occupation.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q02", "job_id": "3693067744", "grade": 1, "reason": "General entry software engineer, transferable.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q02", "job_id": "3693073444", "grade": 1, "reason": "Video streaming infra engineer, adjacent.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q02", "job_id": "3693586581", "grade": 0, "reason": "Oilfield field engineer, unrelated.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q02", "job_id": "3693597481", "grade": 1, "reason": "General SDE role, adjacent.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q02", "job_id": "3697339958", "grade": 1, "reason": "Business analyst for AI/ML products, different role.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q02", "job_id": "3697361032", "grade": 0, "reason": "Academic advisor, unrelated.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q02", "job_id": "3697362279", "grade": 1, "reason": "General software engineer, adjacent.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q02", "job_id": "3699086269", "grade": 1, "reason": "Lead data engineer, adjacent.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q02", "job_id": "3699418205", "grade": 1, "reason": "Research internship in NLP/CV, below level and research-focused.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q02", "job_id": "3701155920", "grade": 1, "reason": "Cloud data architect, adjacent.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q02", "job_id": "3701196915", "grade": 1, "reason": "AWS Python application developer, adjacent.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q02", "job_id": "3701316441", "grade": 1, "reason": "IT operations engineer with AWS, adjacent.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q02", "job_id": "3749340883", "grade": 1, "reason": "Cloud architect, adjacent infra role.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q02", "job_id": "3749344770", "grade": 0, "reason": "Online tutor, unrelated.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q02", "job_id": "3749347419", "grade": 1, "reason": "Azure cloud infrastructure engineer, adjacent.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q02", "job_id": "3749351488", "grade": 3, "reason": "Machine learning engineer building ML platform, strong match.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q02", "job_id": "3749351896", "grade": 1, "reason": "MLOps product manager, different role.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q02", "job_id": "3749360141", "grade": 2, "reason": "Senior data scientist with ML/LLMs, closely related.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q02", "job_id": "3755595147", "grade": 0, "reason": "Language course creator, unrelated.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q02", "job_id": "3756105173", "grade": 2, "reason": "End-to-end ML engineering role with big data, closely related.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q02", "job_id": "3756173882", "grade": 1, "reason": "Client-facing AI solution architect, different role.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q02", "job_id": "3757470425", "grade": 1, "reason": "AWS cloud admin SME, adjacent infra role.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q02", "job_id": "3757470595", "grade": 2, "reason": "Python forecasting/anomaly detection productionization, closely related.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q02", "job_id": "3757490630", "grade": 2, "reason": "Data scientist role, closely related to ML engineering.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q02", "job_id": "3757700106", "grade": 1, "reason": "DevOps with AWS/Docker/K8s overlaps but not ML.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q02", "job_id": "3757727607", "grade": 1, "reason": "Scientific software engineer for data assimilation, adjacent.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q02", "job_id": "3757738099", "grade": 1, "reason": "Production engineer, adjacent.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q02", "job_id": "3757915686", "grade": 1, "reason": "Storage SRE with Kubernetes, adjacent.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q03", "job_id": "3693055030", "grade": 1, "reason": "Clinical specialist at health tech company, adjacent.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q03", "job_id": "3693064902", "grade": 3, "reason": "Travel med-surg RN, direct match.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q03", "job_id": "3693589009", "grade": 2, "reason": "OR RN requiring OR experience, different specialty.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q03", "job_id": "3697354195", "grade": 0, "reason": "Manufacturing coordinator, unrelated.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q03", "job_id": "3697387337", "grade": 1, "reason": "LVN role, lower license level.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q03", "job_id": "3699404497", "grade": 1, "reason": "Assistant director of nursing, management role.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q03", "job_id": "3699415236", "grade": 2, "reason": "RN role in OR, different specialty.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q03", "job_id": "3699421606", "grade": 2, "reason": "Interventional radiology RN, different specialty.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q03", "job_id": "3749347796", "grade": 1, "reason": "Nursing technician, below RN level.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q03", "job_id": "3749358672", "grade": 2, "reason": "RN admissions nurse in long-term care, related.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q03", "job_id": "3749360569", "grade": 1, "reason": "LPN coordinator role, different license level.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q03", "job_id": "3753091053", "grade": 2, "reason": "New-grad med-surg RN residency, below seniority.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q03", "job_id": "3755551856", "grade": 0, "reason": "Nuclear medicine technologist, different occupation.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q03", "job_id": "3756108519", "grade": 3, "reason": "Med-surg staff nurse, direct match.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q03", "job_id": "3756139964", "grade": 2, "reason": "OR RN, different specialty.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q03", "job_id": "3756144527", "grade": 2, "reason": "CVOR RN, different specialty.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q03", "job_id": "3756904844", "grade": 0, "reason": "IR technologist, different occupation.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q03", "job_id": "3756929129", "grade": 1, "reason": "Nurse practitioner requires advanced credential.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q03", "job_id": "3757410386", "grade": 1, "reason": "Surgical tech, related healthcare role.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q03", "job_id": "3757413357", "grade": 1, "reason": "Surgical tech, related healthcare role.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q03", "job_id": "3757414773", "grade": 3, "reason": "Travel med-surg RN, direct match.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q03", "job_id": "3757459010", "grade": 2, "reason": "LTC travel RN, related nursing.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q03", "job_id": "3757459165", "grade": 2, "reason": "RN outpatient reviewer requiring review experience.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q03", "job_id": "3757459185", "grade": 3, "reason": "Float pool RN with BLS/ACLS, strong match.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q03", "job_id": "3757466518", "grade": 0, "reason": "Client onboarding specialist, unrelated.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q03", "job_id": "3757470004", "grade": 2, "reason": "OR RN requiring OR experience.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q03", "job_id": "3757483827", "grade": 2, "reason": "SNF RN, related nursing.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q03", "job_id": "3757484776", "grade": 3, "reason": "Med-surg RN, direct match.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q03", "job_id": "3757485744", "grade": 2, "reason": "LTAC RN, related acute nursing.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q03", "job_id": "3757486708", "grade": 3, "reason": "Telemetry RN, direct match.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q03", "job_id": "3757490251", "grade": 2, "reason": "SNF post-ICU RN, related nursing.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q03", "job_id": "3757497656", "grade": 3, "reason": "Med-surg RN contract, direct match.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q03", "job_id": "3757706205", "grade": 2, "reason": "Telephonic BSN RN patient support, related nursing role.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q03", "job_id": "3757733541", "grade": 1, "reason": "LPN intern, below level.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q03", "job_id": "3757743797", "grade": 2, "reason": "ICU RN, different specialty.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q03", "job_id": "3757746248", "grade": 0, "reason": "Lab medical technologist, different occupation.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q03", "job_id": "3757749948", "grade": 2, "reason": "RN women's care unit, different specialty.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q03", "job_id": "3757781383", "grade": 2, "reason": "ICU travel RN, different specialty.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q04", "job_id": "3690849028", "grade": 0, "reason": "RIA client service associate, different occupation.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q04", "job_id": "3693031616", "grade": 1, "reason": "External audit manager, different track.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q04", "job_id": "3693046738", "grade": 3, "reason": "Accountant I with AP and records, matches.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q04", "job_id": "3693047257", "grade": 1, "reason": "Indirect tax admin assistant, different focus.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q04", "job_id": "3693050561", "grade": 2, "reason": "AP clerk, below level but related.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q04", "job_id": "3693069660", "grade": 2, "reason": "Senior accountant needing public company and fixed asset experience.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q04", "job_id": "3693599611", "grade": 3, "reason": "Staff accountant with close, recs, audits, direct match.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q04", "job_id": "3694101263", "grade": 0, "reason": "Travel agent, unrelated.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q04", "job_id": "3694102316", "grade": 3, "reason": "Staff accountant with audit requests and recs, direct match.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q04", "job_id": "3694119282", "grade": 2, "reason": "AP specialist with JEs and close support, related.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q04", "job_id": "3694120108", "grade": 2, "reason": "Accounting specialist, related.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q04", "job_id": "3699085411", "grade": 1, "reason": "Audit/tax internship, below level.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q04", "job_id": "3699419444", "grade": 2, "reason": "Senior accountant with audit schedules and JEs, slightly above level.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q04", "job_id": "3700368597", "grade": 3, "reason": "Staff accountant with JEs and recs, direct match.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q04", "job_id": "3701307271", "grade": 1, "reason": "Fund accounting director, too senior.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q04", "job_id": "3701310321", "grade": 2, "reason": "Senior accountant managing staff with SOX, above level.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q04", "job_id": "3701318168", "grade": 3, "reason": "Staff accountant, direct match.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q04", "job_id": "3701321533", "grade": 1, "reason": "Accounting manager with 5 reports, too senior.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q04", "job_id": "3701324659", "grade": 2, "reason": "Accounting manager at small club, stretch.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q04", "job_id": "3749348477", "grade": 3, "reason": "Staff accountant with recs and close, direct match.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q04", "job_id": "3749368527", "grade": 2, "reason": "Senior staff accountant, slightly above level.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q04", "job_id": "3755573034", "grade": 3, "reason": "Accountant with JEs, recs, close, direct match.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q04", "job_id": "3756511767", "grade": 1, "reason": "Operational finance manager, different role.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q04", "job_id": "3757435778", "grade": 3, "reason": "Staff accountant at bank, direct match.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q04", "job_id": "3757462866", "grade": 2, "reason": "Small accounting manager role, stretch.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q04", "job_id": "3757492043", "grade": 2, "reason": "Senior accountant, slightly above level.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q04", "job_id": "3757728489", "grade": 1, "reason": "Controller, too senior.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q04", "job_id": "3757738178", "grade": 1, "reason": "Commissions rep, adjacent.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q05", "job_id": "3693043700", "grade": 0, "reason": "Retail POS development manager, different role.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q05", "job_id": "3693048643", "grade": 1, "reason": "Software consultant on core libraries, adjacent.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q05", "job_id": "3693049439", "grade": 2, "reason": "Full stack engineer, closely related.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q05", "job_id": "3693054429", "grade": 1, "reason": "ServiceNow engineer, different specialty.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q05", "job_id": "3693066737", "grade": 1, "reason": "Mobile app developer, adjacent.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q05", "job_id": "3693067744", "grade": 1, "reason": "Generalist entry software engineer, transferable.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q05", "job_id": "3693069225", "grade": 0, "reason": "Unix systems engineer, different occupation.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q05", "job_id": "3693582827", "grade": 0, "reason": "Package handler, unrelated.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q05", "job_id": "3694102365", "grade": 1, "reason": "Salesforce developer, different specialty.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q05", "job_id": "3694113370", "grade": 0, "reason": "Package handler, unrelated.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q05", "job_id": "3694147694", "grade": 1, "reason": "Android developer, adjacent.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q05", "job_id": "3699058317", "grade": 1, "reason": "Generic application developer, adjacent.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q05", "job_id": "3699060101", "grade": 1, "reason": ".NET full stack, adjacent.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q05", "job_id": "3699406899", "grade": 1, "reason": "Accessibility analyst, adjacent.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q05", "job_id": "3701196915", "grade": 1, "reason": "AWS Python app developer, adjacent.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q05", "job_id": "3701314646", "grade": 3, "reason": "Senior frontend developer, same occupation.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q05", "job_id": "3701315990", "grade": 1, "reason": "SharePoint developer, adjacent.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q05", "job_id": "3749343958", "grade": 2, "reason": "Full stack Java/Angular, closely related.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q05", "job_id": "3749344717", "grade": 2, "reason": "Web application developer, closely related.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q05", "job_id": "3749351896", "grade": 0, "reason": "MLOps product manager, unrelated.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q05", "job_id": "3749900665", "grade": 0, "reason": "Avionics systems engineer, unrelated.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q05", "job_id": "3754761827", "grade": 2, "reason": "Fullstack engineer, closely related.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q05", "job_id": "3755582819", "grade": 1, "reason": "PeopleSoft developer, different specialty.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q05", "job_id": "3755588081", "grade": 1, "reason": "Embedded C++ developer, different specialty.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q05", "job_id": "3756110280", "grade": 1, "reason": "Game online services engineering lead, adjacent.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q05", "job_id": "3757492529", "grade": 1, "reason": "JS/TS test automation, adjacent.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q05", "job_id": "3757727889", "grade": 1, "reason": "Algorithm implementation developer, adjacent.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q05", "job_id": "3757738099", "grade": 1, "reason": "Production engineer, adjacent.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q05", "job_id": "3757751227", "grade": 1, "reason": "Marketing tech manager building web pages, adjacent.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q05", "job_id": "3757915686", "grade": 0, "reason": "Storage SRE, different occupation.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q06", "job_id": "3693043700", "grade": 1, "reason": "Retail IT dev manager, different role.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q06", "job_id": "3693046636", "grade": 3, "reason": "Java/Spring Boot developer with profiling, direct match.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q06", "job_id": "3693049439", "grade": 1, "reason": "Full stack, explicitly not Java.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q06", "job_id": "3693054429", "grade": 1, "reason": "ServiceNow engineer, different specialty.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q06", "job_id": "3693066737", "grade": 1, "reason": "Mobile developer, adjacent.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q06", "job_id": "3693067587", "grade": 3, "reason": "Java Spring Boot microservices developer, strong match.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q06", "job_id": "3693067744", "grade": 2, "reason": "Software engineer incl. Java/REST, below seniority.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q06", "job_id": "3693073444", "grade": 1, "reason": "Video streaming infra, requires domain experience.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q06", "job_id": "3693588019", "grade": 1, "reason": "Eagle product support, adjacent.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q06", "job_id": "3694105784", "grade": 1, "reason": "IT business analyst, different role.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q06", "job_id": "3694113945", "grade": 2, "reason": "Software engineer at payments platform, related.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q06", "job_id": "3694147694", "grade": 1, "reason": "Android developer, adjacent.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q06", "job_id": "3697362279", "grade": 2, "reason": "Software engineer III, related.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q06", "job_id": "3699046289", "grade": 2, "reason": "Java architect role, closely related.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q06", "job_id": "3699058317", "grade": 2, "reason": "Senior applications developer, related.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q06", "job_id": "3701155920", "grade": 1, "reason": "Cloud data architect, adjacent.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q06", "job_id": "3701196915", "grade": 2, "reason": "AWS backend application developer, related.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q06", "job_id": "3701196965", "grade": 2, "reason": "Java microservices architect, closely related.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q06", "job_id": "3701315990", "grade": 1, "reason": "SharePoint developer, adjacent.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q06", "job_id": "3749343958", "grade": 2, "reason": "Full stack Java/Angular, related.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q06", "job_id": "3756112408", "grade": 3, "reason": "Java Spring Boot microservices developer, strong match.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q06", "job_id": "3757459768", "grade": 1, "reason": "Boomi integration architect, different specialty.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q06", "job_id": "3757491175", "grade": 3, "reason": "Java REST developer, matches.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q06", "job_id": "3757747246", "grade": 2, "reason": "Java/Python developer with K8s, related.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q06", "job_id": "3757915686", "grade": 1, "reason": "Storage SRE, adjacent.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q07", "job_id": "3693054141", "grade": 2, "reason": "Freight dock supervisor; related field, supervisory step up.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q07", "job_id": "3693582827", "grade": 3, "reason": "Package handler in warehouse environment matches experience.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q07", "job_id": "3694113370", "grade": 3, "reason": "Package handler in warehouse environment matches experience.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q07", "job_id": "3697351606", "grade": 3, "reason": "Forklift operator doing picking, put-away and loading matches well.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q07", "job_id": "3697366081", "grade": 1, "reason": "CDL driver role requires license the candidate lacks.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q07", "job_id": "3697377958", "grade": 0, "reason": "Construction field engineer, different occupation.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q07", "job_id": "3697388897", "grade": 3, "reason": "Warehouse associate/loader role matching candidate's experience.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q07", "job_id": "3699054996", "grade": 0, "reason": "IT data center analyst, unrelated.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q07", "job_id": "3699059117", "grade": 0, "reason": "Maintenance technician repairing equipment, different occupation.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q07", "job_id": "3700549414", "grade": 2, "reason": "Lumber yard loading, unloading and stocking is closely related material handling.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q07", "job_id": "3701153697", "grade": 1, "reason": "Equipment installer with some truck unloading; different trade.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q07", "job_id": "3701304087", "grade": 1, "reason": "Materials management leadership role, well above a warehouse associate's level.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q07", "job_id": "3701320564", "grade": 3, "reason": "Material handler picking parts matches warehouse skills.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q07", "job_id": "3701365875", "grade": 3, "reason": "Forklift operator loading/unloading matches forklift-certified candidate.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q07", "job_id": "3749346277", "grade": 0, "reason": "Concrete leveling trade work, unrelated.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q07", "job_id": "3749355213", "grade": 3, "reason": "Warehouse associate sorting, storing and shipping parts matches.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q07", "job_id": "3749376663", "grade": 2, "reason": "DC outbound team lead; same field with modest step up.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q07", "job_id": "3749909376", "grade": 0, "reason": "Wastewater lift station maintenance, unrelated.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q07", "job_id": "3755126635", "grade": 0, "reason": "Hotel maintenance engineering, unrelated.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q07", "job_id": "3755554929", "grade": 1, "reason": "Waste collection helper, physical labor but different role.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q07", "job_id": "3755582398", "grade": 0, "reason": "Cannabis production lead, different occupation.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q07", "job_id": "3755595221", "grade": 0, "reason": "Metallurgical quality testing technician, different occupation.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q07", "job_id": "3755595345", "grade": 3, "reason": "Forklift operator role fits forklift-certified warehouse worker.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q07", "job_id": "3756104949", "grade": 2, "reason": "Delivery material handler is closely related loading work.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q07", "job_id": "3756511767", "grade": 0, "reason": "Finance/business analysis role, different occupation.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q07", "job_id": "3757461081", "grade": 3, "reason": "Warehouse shipping/receiving technician, candidate meets requirements.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q07", "job_id": "3757498308", "grade": 1, "reason": "Warehouse manager role requires managerial leadership the associate lacks.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q07", "job_id": "3757703797", "grade": 1, "reason": "Fine art logistics registrar needs specialized import/export knowledge.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q07", "job_id": "3757731070", "grade": 3, "reason": "Warehouse operator shipping/receiving/storing matches.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q07", "job_id": "3757733291", "grade": 3, "reason": "Shipping/receiving warehouse associate matches.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q07", "job_id": "3757769830", "grade": 2, "reason": "Retail fulfillment associate pulling and loading orders is closely related.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q08", "job_id": "3690825634", "grade": 0, "reason": "Marketing manager, unrelated.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q08", "job_id": "3693043658", "grade": 0, "reason": "Water utilities technician, different occupation.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q08", "job_id": "3693054141", "grade": 1, "reason": "Freight terminal supervisor, related industry but different role.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q08", "job_id": "3693057198", "grade": 0, "reason": "Security officer, different occupation.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q08", "job_id": "3693058074", "grade": 2, "reason": "CDL roll-off truck driver; candidate's Class A covers it though local waste work differs.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q08", "job_id": "3694131711", "grade": 2, "reason": "Class A CDL yard jockey; same license, mostly yard spotting.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q08", "job_id": "3694148899", "grade": 3, "reason": "Local Class A CDL truck driver matches.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q08", "job_id": "3694153542", "grade": 0, "reason": "Sales role at trucking tech company, different occupation.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q08", "job_id": "3697351548", "grade": 0, "reason": "Retail assistant store manager, unrelated.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q08", "job_id": "3697364345", "grade": 3, "reason": "CDL propane truck driver; candidate's hazmat endorsement fits.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q08", "job_id": "3697366081", "grade": 3, "reason": "CDL delivery truck driver matches.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q08", "job_id": "3697366117", "grade": 3, "reason": "CDL-A tractor-trailer driver role matches.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q08", "job_id": "3697393988", "grade": 2, "reason": "Construction materials distributor truck driver; related driving role.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q08", "job_id": "3699056933", "grade": 1, "reason": "Road maintenance equipment operator with some truck driving.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q08", "job_id": "3699095325", "grade": 0, "reason": "Specialty vehicle technical support/training manager, different occupation.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q08", "job_id": "3701091903", "grade": 0, "reason": "CPA tax accountant, unrelated.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q08", "job_id": "3701184819", "grade": 1, "reason": "Part-time non-CDL van driver, far below candidate's target.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q08", "job_id": "3701369611", "grade": 3, "reason": "Propane delivery CDL driver role fits hazmat-endorsed driver.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q08", "job_id": "3742893389", "grade": 0, "reason": "Pipeline regulatory compliance specialist, different occupation.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q08", "job_id": "3745434671", "grade": 0, "reason": "Vehicle cosmetic reconditioning, different occupation.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q08", "job_id": "3749350402", "grade": 0, "reason": "Legal licensing compliance, unrelated.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q08", "job_id": "3749352151", "grade": 0, "reason": "Dock and door service technician, unrelated.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q08", "job_id": "3749367702", "grade": 1, "reason": "Yard attendant moving vehicles on lot, not truck driving.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q08", "job_id": "3749384763", "grade": 0, "reason": "Tax preparer, unrelated.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q08", "job_id": "3755554929", "grade": 1, "reason": "Waste truck helper, not a driving role.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q08", "job_id": "3755578504", "grade": 0, "reason": "Accounts payable clerk, unrelated.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q08", "job_id": "3756775744", "grade": 0, "reason": "Construction inspector, unrelated.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q08", "job_id": "3757445995", "grade": 0, "reason": "Network engineer, unrelated.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q08", "job_id": "3757469006", "grade": 0, "reason": "Automotive diagnostic technician, different occupation.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q08", "job_id": "3757488120", "grade": 0, "reason": "Insurance catastrophe modeler, unrelated.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q08", "job_id": "3757493078", "grade": 0, "reason": "Call center customer service, unrelated.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q08", "job_id": "3757738145", "grade": 0, "reason": "Construction superintendent, unrelated.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q08", "job_id": "3757914317", "grade": 0, "reason": "Apartment maintenance manager, unrelated.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q09", "job_id": "3693046436", "grade": 2, "reason": "Staffing services full-cycle B2B sales; related.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q09", "job_id": "3693048281", "grade": 1, "reason": "Convention destination sales, different domain.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q09", "job_id": "3693054088", "grade": 3, "reason": "Account executive at e-commerce software startup, strong match.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q09", "job_id": "3693062915", "grade": 3, "reason": "Software account executive with new business generation, strong match.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q09", "job_id": "3693068604", "grade": 2, "reason": "SaaS SDR role; related but junior to candidate.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q09", "job_id": "3693070210", "grade": 2, "reason": "B2B tech startup business development; related sales role.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q09", "job_id": "3693073456", "grade": 0, "reason": "Accountant, unrelated.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q09", "job_id": "3693588041", "grade": 1, "reason": "Ad agency account manager, client service not sales.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q09", "job_id": "3693588242", "grade": 1, "reason": "Entry-level B2C face-to-face sales, not a fit.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q09", "job_id": "3694160489", "grade": 1, "reason": "Adtech account manager running marketing campaigns, adjacent.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q09", "job_id": "3697356666", "grade": 1, "reason": "Enterprise distribution account manager needing pharma vertical expertise.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q09", "job_id": "3697385727", "grade": 2, "reason": "Enterprise cloud software sales requiring 10 years; seniority gap.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q09", "job_id": "3697389031", "grade": 2, "reason": "SMB business AE selling telecom services; related B2B sales.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q09", "job_id": "3699093123", "grade": 1, "reason": "Inside sales support plus admin assistant duties, junior.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q09", "job_id": "3701304502", "grade": 2, "reason": "B2B outside sales of packaging; related sales role.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q09", "job_id": "3701315786", "grade": 2, "reason": "Business connectivity field sales with pipeline management; related.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q09", "job_id": "3701318368", "grade": 3, "reason": "Generic B2B sales account executive; candidate meets requirements.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q09", "job_id": "3748838860", "grade": 2, "reason": "Senior account manager with new business; related sales role.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q09", "job_id": "3749347151", "grade": 1, "reason": "Technical sales engineer requiring mechanical expertise.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q09", "job_id": "3749347664", "grade": 1, "reason": "Contract cold-calling appointment setter, well below candidate's level.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q09", "job_id": "3749347767", "grade": 1, "reason": "Marketing agency account manager mixing project oversight and sales.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q09", "job_id": "3749356185", "grade": 1, "reason": "Wealth management business development, different domain.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q09", "job_id": "3749375218", "grade": 1, "reason": "Account-based marketing role, adjacent function.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q09", "job_id": "3755555268", "grade": 2, "reason": "Enterprise IT services hunter sales; related.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q09", "job_id": "3755582293", "grade": 1, "reason": "Agency client service leadership, adjacent role.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q09", "job_id": "3756112922", "grade": 0, "reason": "Media buyer, different occupation.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q09", "job_id": "3756113016", "grade": 0, "reason": "Accounts receivable analyst, unrelated.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q09", "job_id": "3756138070", "grade": 2, "reason": "SaaS account manager for existing customers; closely related sales role.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q09", "job_id": "3756149697", "grade": 2, "reason": "B2B AE selling HR services/PEO; related.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q09", "job_id": "3756154755", "grade": 1, "reason": "Revenue operations analytics, adjacent function.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q09", "job_id": "3757162309", "grade": 1, "reason": "Solutions marketing leadership, adjacent function.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q09", "job_id": "3757449489", "grade": 1, "reason": "Service-oriented account manager with accounting duties, not sales.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q09", "job_id": "3757454939", "grade": 2, "reason": "Outside sales account manager; related B2B sales.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q09", "job_id": "3757486679", "grade": 2, "reason": "B2B SaaS sales manager; step up into team management.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q09", "job_id": "3757702556", "grade": 3, "reason": "B2B account executive selling shipping software platform, full cycle.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q09", "job_id": "3757712233", "grade": 0, "reason": "Media production head, unrelated.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q09", "job_id": "3757714697", "grade": 1, "reason": "Insurance agency franchise owner, different path.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q10", "job_id": "3690825634", "grade": 2, "reason": "DTC retention marketing manager; related digital marketing role.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q10", "job_id": "3693039908", "grade": 2, "reason": "Marketing and communications manager; related.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q10", "job_id": "3693047326", "grade": 2, "reason": "CRM/email marketing automation manager; related.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q10", "job_id": "3693051334", "grade": 2, "reason": "Social media manager; related digital marketing role.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q10", "job_id": "3693070205", "grade": 1, "reason": "Artist marketing in music industry, different specialty.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q10", "job_id": "3693074035", "grade": 0, "reason": "Operations area manager, unrelated.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q10", "job_id": "3693591146", "grade": 0, "reason": "Apartment locating sales/recruiting lead, unrelated.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q10", "job_id": "3694102822", "grade": 2, "reason": "Marketing campaign analyst; related role.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q10", "job_id": "3694160489", "grade": 2, "reason": "Adtech account manager planning digital marketing campaigns; related.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q10", "job_id": "3699407235", "grade": 1, "reason": "Game growth product manager, adjacent field.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q10", "job_id": "3701315786", "grade": 0, "reason": "Field sales account manager, different occupation.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q10", "job_id": "3701334216", "grade": 1, "reason": "Hospitality weddings sales/marketing, different focus.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q10", "job_id": "3749342413", "grade": 1, "reason": "Wireless hardware product manager with some marketing.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q10", "job_id": "3749342855", "grade": 2, "reason": "Junior paid search strategist; related but below level.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q10", "job_id": "3749347767", "grade": 1, "reason": "Agency account manager focused on sales acquisition.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q10", "job_id": "3749349055", "grade": 2, "reason": "Senior paid search analyst; related specialist role.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q10", "job_id": "3749349526", "grade": 1, "reason": "Nonprofit revenue/fundraising development, different specialty.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q10", "job_id": "3749375218", "grade": 2, "reason": "B2B ABM field marketing manager; related marketing role.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q10", "job_id": "3749905281", "grade": 2, "reason": "Email/SMS marketing automation coordinator; related but junior.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q10", "job_id": "3755577323", "grade": 3, "reason": "Paid search role managing seven-figure budgets matches candidate.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q10", "job_id": "3756100793", "grade": 2, "reason": "Marketing manager at media agency Web3 division; related.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q10", "job_id": "3756112922", "grade": 2, "reason": "Paid social media buyer; related to candidate's paid social skills.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q10", "job_id": "3756154755", "grade": 1, "reason": "Revenue operations analytics, adjacent.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q10", "job_id": "3756176716", "grade": 1, "reason": "Travel content writer, adjacent role.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q10", "job_id": "3757420216", "grade": 1, "reason": "Digital ad sales role, different occupation.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q10", "job_id": "3757463076", "grade": 2, "reason": "Marketing director with budget/ROI; related, seniority higher.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q10", "job_id": "3757731871", "grade": 2, "reason": "Ecommerce digital marketing specialist; related.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q10", "job_id": "3757751227", "grade": 1, "reason": "Marketing technology/web development manager, different skill set.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q10", "job_id": "3757911733", "grade": 0, "reason": "Healthcare tech product manager, different occupation.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q11", "job_id": "3690832043", "grade": 3, "reason": "HR generalist role matches.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q11", "job_id": "3693046843", "grade": 0, "reason": "FP&A director, unrelated.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q11", "job_id": "3693046926", "grade": 0, "reason": "IAM engineer, unrelated.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q11", "job_id": "3693062904", "grade": 2, "reason": "HR manager; same field, step up in seniority.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q11", "job_id": "3693070330", "grade": 1, "reason": "Director of compensation, specialized and senior.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q11", "job_id": "3693073138", "grade": 2, "reason": "HR systems analyst; related HRIS work.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q11", "job_id": "3693599819", "grade": 2, "reason": "HR director at small company; related, senior step up.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q11", "job_id": "3694101599", "grade": 2, "reason": "HRIS analyst; related to candidate's Workday experience.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q11", "job_id": "3694102470", "grade": 1, "reason": "Healthcare staffing credentialing, adjacent compliance work.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q11", "job_id": "3694105257", "grade": 0, "reason": "Direct support professional, unrelated.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q11", "job_id": "3694106159", "grade": 0, "reason": "Software test engineer, unrelated.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q11", "job_id": "3697317471", "grade": 1, "reason": "Admin assistant/provider contracting temp, marginal HR.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q11", "job_id": "3697360824", "grade": 2, "reason": "Federal HR retirement/benefits specialist; related HR specialty.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q11", "job_id": "3697364343", "grade": 0, "reason": "General laborer, unrelated.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q11", "job_id": "3697386053", "grade": 3, "reason": "HR business partner/generalist with employee relations and onboarding.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q11", "job_id": "3697395461", "grade": 1, "reason": "HR internship, far below candidate's level.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q11", "job_id": "3699431350", "grade": 0, "reason": "Defense program security, unrelated.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q11", "job_id": "3749353818", "grade": 0, "reason": "Group home manager, unrelated.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q11", "job_id": "3755580868", "grade": 3, "reason": "HR generalist with compliance focus matches.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q11", "job_id": "3755589813", "grade": 1, "reason": "Construction field office admin manager, partial HR admin overlap.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q11", "job_id": "3755598041", "grade": 2, "reason": "Benefits administrator; closely related HR specialty.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q11", "job_id": "3756108130", "grade": 2, "reason": "Payroll and benefits specialist; related HR role.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q11", "job_id": "3756174213", "grade": 1, "reason": "Workday consulting practice manager, different occupation.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q11", "job_id": "3757438627", "grade": 1, "reason": "Agency technical recruiter, adjacent HR function.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q11", "job_id": "3757462170", "grade": 0, "reason": "Structural designer, unrelated.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q11", "job_id": "3757466518", "grade": 0, "reason": "Software client onboarding, different occupation.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q11", "job_id": "3757473017", "grade": 3, "reason": "HR business partner focused on HR operations; candidate fits.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q11", "job_id": "3757486385", "grade": 2, "reason": "Benefits manager requiring 10+ years; related but senior.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q11", "job_id": "3757487404", "grade": 2, "reason": "Plant HR manager; related, step up.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q11", "job_id": "3757498299", "grade": 2, "reason": "Strategic HRBP seeking senior generalist; related step up.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q12", "job_id": "3692368249", "grade": 2, "reason": "Heavy civil construction PM; same occupation, different sector.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q12", "job_id": "3693047827", "grade": 1, "reason": "IT business applications PM, transferable PM skills only.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q12", "job_id": "3693048946", "grade": 3, "reason": "Commercial construction PM on $10M-$25M projects, strong match.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q12", "job_id": "3693048947", "grade": 1, "reason": "Project controls reporting analyst, adjacent.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q12", "job_id": "3693049720", "grade": 1, "reason": "Real estate development director, adjacent field.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q12", "job_id": "3693069465", "grade": 1, "reason": "Environmental remediation engineer, adjacent field.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q12", "job_id": "3693075152", "grade": 0, "reason": "Retail mobile launch project manager, different field.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q12", "job_id": "3697354195", "grade": 0, "reason": "Manufacturing NPI coordinator, unrelated.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q12", "job_id": "3697377958", "grade": 1, "reason": "Entry-level field engineer, junior construction role.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q12", "job_id": "3697383275", "grade": 1, "reason": "Construction safety manager, adjacent role.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q12", "job_id": "3699061072", "grade": 3, "reason": "Construction manager handling schedules, budgets, RFIs matches.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q12", "job_id": "3701318262", "grade": 3, "reason": "Construction PM managing schedule and budget; candidate qualifies.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q12", "job_id": "3701368922", "grade": 2, "reason": "Construction PM for underground utilities; related but different sector.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q12", "job_id": "3730689358", "grade": 1, "reason": "Administrative construction coordinator, junior support role.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q12", "job_id": "3754504293", "grade": 1, "reason": "VDC internship, far below level.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q12", "job_id": "3755571811", "grade": 1, "reason": "Estimator/superintendent posting, different construction role.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q12", "job_id": "3755580510", "grade": 2, "reason": "MEP data center PM requiring hyperscale experience; related.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q12", "job_id": "3755586951", "grade": 1, "reason": "Construction scheduler consultant, adjacent specialty.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q12", "job_id": "3755589813", "grade": 1, "reason": "Site office administrative manager, adjacent.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q12", "job_id": "3755594697", "grade": 2, "reason": "Data center director of construction; related, senior step up.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q12", "job_id": "3756162105", "grade": 2, "reason": "Construction manager for fire systems installation; related.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q12", "job_id": "3757459052", "grade": 2, "reason": "Heavy civil construction PM; same occupation, different sector.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q12", "job_id": "3757484889", "grade": 1, "reason": "Entry-level construction safety coordinator, different role.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q12", "job_id": "3757489143", "grade": 0, "reason": "Logistics project manager, different field.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q12", "job_id": "3757738145", "grade": 2, "reason": "Heavy civil superintendent; closely related construction role.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q12", "job_id": "3757747521", "grade": 1, "reason": "Deep foundations production manager, adjacent.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q12", "job_id": "3757912654", "grade": 1, "reason": "Construction cost estimator, different role.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q13", "job_id": "3693065935", "grade": 3, "reason": "Mechanical design engineer from concept through production release with 3D models and drawings.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q13", "job_id": "3693582883", "grade": 3, "reason": "Product design engineer using SolidWorks with plastics and molding to production.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q13", "job_id": "3693590072", "grade": 2, "reason": "Engineering project role at an injection molder; related to prototype-to-production experience.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q13", "job_id": "3694102926", "grade": 1, "reason": "Manufacturing process engineer, related but not design-focused.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q13", "job_id": "3694125223", "grade": 2, "reason": "Mechanical product design role requiring BSME, but 7+ years CAD and softgoods focus exceed the resume.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q13", "job_id": "3697392939", "grade": 1, "reason": "Medical device quality engineering is a related field but not product design.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q13", "job_id": "3697398355", "grade": 0, "reason": "Maintenance technician for molding machines, different occupation.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q13", "job_id": "3699056789", "grade": 1, "reason": "Principal flex circuit manufacturing engineer, different specialty and seniority.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q13", "job_id": "3699059656", "grade": 1, "reason": "Die tooling engineering is related manufacturing work, not product design.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q13", "job_id": "3701199737", "grade": 1, "reason": "SMT/electronics process engineering is a different engineering role.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q13", "job_id": "3701308256", "grade": 0, "reason": "Production shift supervisor, not engineering.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q13", "job_id": "3701316895", "grade": 3, "reason": "Design engineer for manufacturing with BSME and SolidWorks.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q13", "job_id": "3701325848", "grade": 1, "reason": "Medical device quality engineer, related but different role.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q13", "job_id": "3701359799", "grade": 0, "reason": "Chemical plant production engineering, different discipline.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q13", "job_id": "3748838909", "grade": 0, "reason": "Pipe fitter/welder trade role.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q13", "job_id": "3749341788", "grade": 0, "reason": "Technical writer role.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q13", "job_id": "3749353998", "grade": 0, "reason": "Millwright trade role.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q13", "job_id": "3749395944", "grade": 0, "reason": "Electrical design engineering, different discipline.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q13", "job_id": "3754999502", "grade": 1, "reason": "Sales engineer/estimator uses technical knowledge but is a sales role.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q13", "job_id": "3755596173", "grade": 2, "reason": "CAE simulation engineer overlaps with FEA skills, closely related ME role.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q13", "job_id": "3756905350", "grade": 0, "reason": "Hands-on landing gear assembly technician, not an engineering role.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q13", "job_id": "3757450337", "grade": 0, "reason": "Pharmaceutical OSD process engineer, different field.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q13", "job_id": "3757480716", "grade": 1, "reason": "Mill manufacturing engineer managing woodyard processes, not product design.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q13", "job_id": "3757481956", "grade": 0, "reason": "Electrical transmission network engineering, different occupation.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q13", "job_id": "3757493759", "grade": 0, "reason": "Machinist trade role.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q13", "job_id": "3757494662", "grade": 0, "reason": "Production assembler.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q13", "job_id": "3757726918", "grade": 3, "reason": "Mechanical product design engineer, matching occupation and level.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q13", "job_id": "3757735152", "grade": 2, "reason": "Mechanical machine design engineer, close occupation though machine design focus.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q13", "job_id": "3757931749", "grade": 2, "reason": "Lead mechanical engineer doing design, more senior than resume.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q14", "job_id": "3693045378", "grade": 1, "reason": "Utility work readiness planning coordinator, related field.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q14", "job_id": "3693046147", "grade": 0, "reason": "NetSuite administrator.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q14", "job_id": "3693049720", "grade": 0, "reason": "Real estate development director.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q14", "job_id": "3693054141", "grade": 0, "reason": "Freight operations supervisor.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q14", "job_id": "3693061949", "grade": 1, "reason": "General maintenance mechanic, transferable skills.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q14", "job_id": "3694111382", "grade": 0, "reason": "TIG welder.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q14", "job_id": "3694116139", "grade": 1, "reason": "Electrical engineer requiring BSEE and PE, related field but not qualified.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q14", "job_id": "3697366081", "grade": 0, "reason": "CDL driver.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q14", "job_id": "3697377958", "grade": 1, "reason": "Power delivery field engineer, related construction field but engineering role.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q14", "job_id": "3697383275", "grade": 0, "reason": "Construction safety manager.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q14", "job_id": "3697398355", "grade": 1, "reason": "Maintenance technician repairing electric/hydraulic machines, transferable skills.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q14", "job_id": "3699054938", "grade": 0, "reason": "Construction attorney.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q14", "job_id": "3699059656", "grade": 0, "reason": "Tooling engineer.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q14", "job_id": "3701153697", "grade": 0, "reason": "Kitchen equipment installer.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q14", "job_id": "3701368922", "grade": 0, "reason": "Construction project manager for utilities.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q14", "job_id": "3749352151", "grade": 1, "reason": "Dock and door service technician uses some electrical troubleshooting but different trade.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q14", "job_id": "3749353998", "grade": 0, "reason": "Millwright, different trade.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q14", "job_id": "3749371458", "grade": 0, "reason": "Aircraft interior maintenance crew lead.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q14", "job_id": "3749386552", "grade": 1, "reason": "HVAC technician, related building trade.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q14", "job_id": "3755572867", "grade": 0, "reason": "Crane operator foreman.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q14", "job_id": "3755572868", "grade": 0, "reason": "Pipefitter, different trade.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q14", "job_id": "3755573580", "grade": 2, "reason": "Industrial electrical helper, same trade at lower level.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q14", "job_id": "3755575336", "grade": 2, "reason": "Industrial electrical helper doing conduit and blueprints, same trade but junior level.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q14", "job_id": "3755577129", "grade": 0, "reason": "Structural welder.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q14", "job_id": "3755587372", "grade": 2, "reason": "Controls specialist requiring electrician background, closely related.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q14", "job_id": "3756109953", "grade": 0, "reason": "Groundskeeper.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q14", "job_id": "3757455330", "grade": 2, "reason": "Plant PLC/electrical technician with motor controls, closely related.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q14", "job_id": "3757459703", "grade": 0, "reason": "Fabrication shop operations manager.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q14", "job_id": "3757487962", "grade": 0, "reason": "Equipment solutions internship.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q14", "job_id": "3757490127", "grade": 1, "reason": "Elevator service supervisor, related field but management role.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q14", "job_id": "3757496530", "grade": 0, "reason": "Concrete carpenter.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q14", "job_id": "3757707180", "grade": 0, "reason": "Accounts payable.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q14", "job_id": "3757739026", "grade": 2, "reason": "Electrical maintenance technician on motors and controls, closely related.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q14", "job_id": "3757928942", "grade": 0, "reason": "Railroad worker in charge.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q15", "job_id": "3693049623", "grade": 3, "reason": "Retail pharmacy manager pharmacist, matches licensure and management experience.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q15", "job_id": "3693587136", "grade": 1, "reason": "NP/PA prescribing role, related but different license.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q15", "job_id": "3693592437", "grade": 0, "reason": "Public health program assistant.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q15", "job_id": "3693596797", "grade": 1, "reason": "Family physician, related clinical field but requires MD.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q15", "job_id": "3694109435", "grade": 0, "reason": "MRI technologist.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q15", "job_id": "3697353876", "grade": 1, "reason": "Pharma HCP marketing manager, related industry but different occupation.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q15", "job_id": "3697356666", "grade": 0, "reason": "Enterprise account sales manager.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q15", "job_id": "3697387337", "grade": 1, "reason": "LVN clinical role, related healthcare field.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q15", "job_id": "3699073862", "grade": 0, "reason": "Clinical assistant, different occupation.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q15", "job_id": "3699080343", "grade": 0, "reason": "Medical assistant, different occupation.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q15", "job_id": "3699404497", "grade": 0, "reason": "Nursing administration leadership.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q15", "job_id": "3699412470", "grade": 0, "reason": "Executive chef.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q15", "job_id": "3699418012", "grade": 1, "reason": "CMA administering medications and injections, marginal overlap.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q15", "job_id": "3701199962", "grade": 0, "reason": "Outpatient physical therapist.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q15", "job_id": "3701365892", "grade": 0, "reason": "Hospital healthcare assistant, different occupation.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q15", "job_id": "3728671631", "grade": 1, "reason": "Pharmacy authorization specialist is pharmacy-adjacent admin, below pharmacist scope.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q15", "job_id": "3749351856", "grade": 1, "reason": "RN role with medication administration, related healthcare field but different license.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q15", "job_id": "3749360233", "grade": 0, "reason": "Analytical chemist.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q15", "job_id": "3753085713", "grade": 0, "reason": "Physical therapist.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q15", "job_id": "3753086709", "grade": 0, "reason": "Patient care technician.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q15", "job_id": "3755580893", "grade": 0, "reason": "Pharmacometrics data programmer.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q15", "job_id": "3755596584", "grade": 1, "reason": "Physician medical director, related clinical field but requires MD.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q15", "job_id": "3756103192", "grade": 1, "reason": "LPN/LVN role, related healthcare field.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q15", "job_id": "3756142786", "grade": 0, "reason": "Anesthesia physician services operations director.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q15", "job_id": "3756144527", "grade": 1, "reason": "OR RN, related healthcare field but different license.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q15", "job_id": "3757405418", "grade": 0, "reason": "DevOps engineer.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q15", "job_id": "3757448024", "grade": 1, "reason": "Call center patient coordinator handling refill requests, marginal overlap.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q15", "job_id": "3757456886", "grade": 0, "reason": "Real estate sales.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q15", "job_id": "3757459165", "grade": 1, "reason": "RN medical review role, related healthcare field.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q15", "job_id": "3757463086", "grade": 0, "reason": "Clinical contracts manager.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q15", "job_id": "3757466518", "grade": 0, "reason": "Client onboarding specialist.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q15", "job_id": "3757483737", "grade": 1, "reason": "RN role, related healthcare field.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q15", "job_id": "3757489297", "grade": 1, "reason": "Correctional RN administering medications, related field but different license.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q15", "job_id": "3757734476", "grade": 1, "reason": "Nurse practitioner, related prescribing field but different license.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q15", "job_id": "3757737763", "grade": 0, "reason": "Aesthetics clinic client coordinator.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q15", "job_id": "3757786080", "grade": 1, "reason": "Travel RN, related healthcare field.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q15", "job_id": "3757910977", "grade": 0, "reason": "Occupational therapist.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q15", "job_id": "3757915597", "grade": 2, "reason": "Hospital pharmacy director, same occupation but higher seniority.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q16", "job_id": "3691786992", "grade": 0, "reason": "Optometrist.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q16", "job_id": "3693046507", "grade": 3, "reason": "Home health physical therapist, same occupation.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q16", "job_id": "3693055226", "grade": 0, "reason": "Radiation therapist.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q16", "job_id": "3693596797", "grade": 0, "reason": "Family physician.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q16", "job_id": "3699089216", "grade": 1, "reason": "Orthopedics medical assistant, related setting but lower-level role.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q16", "job_id": "3699421606", "grade": 0, "reason": "Interventional radiology RN.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q16", "job_id": "3748837719", "grade": 1, "reason": "Orthopedic PA, related field but different license.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q16", "job_id": "3749903758", "grade": 0, "reason": "Audiologist.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q16", "job_id": "3753085713", "grade": 3, "reason": "Physical therapist role, same occupation.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q16", "job_id": "3753087637", "grade": 0, "reason": "Day surgery RN.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q16", "job_id": "3755579676", "grade": 1, "reason": "Health coach, related wellness field.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q16", "job_id": "3755587672", "grade": 3, "reason": "Temporary outpatient physical therapist.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q16", "job_id": "3756102870", "grade": 0, "reason": "Veterinary extern.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q16", "job_id": "3756109145", "grade": 3, "reason": "Outpatient orthopedic physical therapist.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q16", "job_id": "3756111353", "grade": 0, "reason": "RN care navigator.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q16", "job_id": "3756113465", "grade": 3, "reason": "Licensed PT rehab contract role.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q16", "job_id": "3756115107", "grade": 3, "reason": "Licensed PT rehab contract role.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q16", "job_id": "3756143999", "grade": 0, "reason": "Family medicine NP/PA.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q16", "job_id": "3756929129", "grade": 1, "reason": "Orthopedic surgical NP, related field but different license.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q16", "job_id": "3757410386", "grade": 0, "reason": "Surgical technologist.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q16", "job_id": "3757413274", "grade": 3, "reason": "Hospital physical therapist evaluating and treating patients.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q16", "job_id": "3757423346", "grade": 0, "reason": "Research assistant.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q16", "job_id": "3757737763", "grade": 0, "reason": "Aesthetics client coordinator.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q16", "job_id": "3757908556", "grade": 3, "reason": "Outpatient physical therapist role.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q17", "job_id": "3693047630", "grade": 3, "reason": "Client service coordinator handling phone/email inquiries and records.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q17", "job_id": "3693053385", "grade": 1, "reason": "Retail sales representative.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q17", "job_id": "3693063737", "grade": 3, "reason": "Inbound phone customer payment representative.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q17", "job_id": "3693583576", "grade": 2, "reason": "Retail CSR/cashier answering calls, related customer service.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q17", "job_id": "3693586778", "grade": 1, "reason": "Bank teller, transferable customer skills.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q17", "job_id": "3694100350", "grade": 2, "reason": "Inbound healthcare billing calls, closely related with healthcare preference.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q17", "job_id": "3694102276", "grade": 2, "reason": "Customer order representative for accounts, closely related.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q17", "job_id": "3694150832", "grade": 1, "reason": "Branch operations coordinator with billing and AR, related admin role.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q17", "job_id": "3696997048", "grade": 1, "reason": "BPO technical lead overseeing support team, related but supervisory/technical.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q17", "job_id": "3697388953", "grade": 0, "reason": "Field service technician.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q17", "job_id": "3697395042", "grade": 0, "reason": "Accounts payable processor.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q17", "job_id": "3699061125", "grade": 2, "reason": "Client services rep supporting advisors, related.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q17", "job_id": "3699086427", "grade": 0, "reason": "QA testing consultant.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q17", "job_id": "3701198757", "grade": 3, "reason": "E-commerce customer service specialist across digital channels.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q17", "job_id": "3701303078", "grade": 0, "reason": "Senior software project manager.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q17", "job_id": "3748842300", "grade": 2, "reason": "Customer service manager, same field but more senior.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q17", "job_id": "3749348587", "grade": 3, "reason": "Customer experience via phone, email and chat.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q17", "job_id": "3753098841", "grade": 3, "reason": "Credit union contact center representative.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q17", "job_id": "3755592780", "grade": 2, "reason": "Escalated customer calls/cases specialist, closely related.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q17", "job_id": "3755595038", "grade": 0, "reason": "Material handler.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q17", "job_id": "3755596214", "grade": 0, "reason": "ServiceNow technical consultant.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q17", "job_id": "3756106074", "grade": 1, "reason": "Physician recruiting, different occupation.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q17", "job_id": "3756107374", "grade": 2, "reason": "Technical customer support with ticketing, closely related.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q17", "job_id": "3756109281", "grade": 1, "reason": "CRM marketing manager, different role.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q17", "job_id": "3757468973", "grade": 1, "reason": "Patient registration, transferable customer skills.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q17", "job_id": "3757490704", "grade": 1, "reason": "Technical account manager, different role.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q17", "job_id": "3757491802", "grade": 1, "reason": "Senior customer success manager, different role and seniority.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q17", "job_id": "3757493078", "grade": 3, "reason": "Call center customer service specialist requiring 2 years experience.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q17", "job_id": "3757495255", "grade": 2, "reason": "Retail store CSR/cashier, related customer service.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q17", "job_id": "3757701683", "grade": 3, "reason": "Contact center CSR role.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q17", "job_id": "3757728356", "grade": 2, "reason": "In-store financial services CSR, related customer service.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q17", "job_id": "3757737763", "grade": 1, "reason": "In-person clinic client coordinator with sales focus.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q17", "job_id": "3757742620", "grade": 3, "reason": "CSR via phone, email and chat.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q17", "job_id": "3757749897", "grade": 2, "reason": "Contact center investment service specialist, closely related.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q18", "job_id": "3693041894", "grade": 1, "reason": "Accounting manager.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q18", "job_id": "3693044307", "grade": 2, "reason": "Finance transformation analyst, related finance role.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q18", "job_id": "3693046843", "grade": 2, "reason": "FP&A director doing budgeting and variance, more senior.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q18", "job_id": "3693047224", "grade": 1, "reason": "Managing director of finance, far more senior.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q18", "job_id": "3693047420", "grade": 3, "reason": "Senior financial analyst with budgeting, forecasting and variance analysis.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q18", "job_id": "3693047461", "grade": 1, "reason": "Finance manager/controller running financial operations, senior.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q18", "job_id": "3693047523", "grade": 1, "reason": "Crypto asset manager middle office analyst.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q18", "job_id": "3693053544", "grade": 2, "reason": "Business planning analyst focused on demand forecasting, related.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q18", "job_id": "3693055053", "grade": 1, "reason": "CFO, far above seniority.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q18", "job_id": "3693599391", "grade": 2, "reason": "Financial modeling and budgets analyst requiring hospitality expertise.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q18", "job_id": "3694101883", "grade": 2, "reason": "Senior treasury analyst with forecasting, closely related.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q18", "job_id": "3694103379", "grade": 1, "reason": "CFO, far above seniority.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q18", "job_id": "3694103411", "grade": 1, "reason": "Equity investment analyst, different occupation.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q18", "job_id": "3694106110", "grade": 3, "reason": "Financial analyst leading budgeting and forecasting with managers.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q18", "job_id": "3697353487", "grade": 1, "reason": "Data/reporting analyst.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q18", "job_id": "3697393859", "grade": 1, "reason": "Credit analytics business analyst.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q18", "job_id": "3700368597", "grade": 1, "reason": "Staff accountant, related but different role.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q18", "job_id": "3701307271", "grade": 1, "reason": "Fund accounting director, different function and seniority.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q18", "job_id": "3701311723", "grade": 2, "reason": "Treasury cash forecasting analyst, closely related finance role.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q18", "job_id": "3701312112", "grade": 0, "reason": "Project manager.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q18", "job_id": "3749345352", "grade": 1, "reason": "Regulatory reporting business analyst.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q18", "job_id": "3749347233", "grade": 2, "reason": "Finance manager doing budgets, forecasts and management reporting, more senior.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q18", "job_id": "3749354482", "grade": 3, "reason": "Financial analyst II role.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q18", "job_id": "3755590682", "grade": 1, "reason": "ERP financial systems analyst.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q18", "job_id": "3755591342", "grade": 2, "reason": "Financial director overseeing analysts, related but more senior.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q18", "job_id": "3757489234", "grade": 3, "reason": "Budgeting, forecasting and analysis business partner.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q18", "job_id": "3757723649", "grade": 2, "reason": "Budget analyst for capital/expense forecasts with project focus.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q18", "job_id": "3757725828", "grade": 1, "reason": "Municipal bond advisory analyst.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q19", "job_id": "3693044650", "grade": 2, "reason": "Security access analyst with incident response elements.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q19", "job_id": "3693052102", "grade": 2, "reason": "Cybersecurity risk analyst, related security analysis.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q19", "job_id": "3693070580", "grade": 2, "reason": "Senior security engineer; related but more senior/engineering.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q19", "job_id": "3693074345", "grade": 1, "reason": "IT audit role requiring CISA, not SOC.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q19", "job_id": "3693598905", "grade": 2, "reason": "RMF/ISSE role using vulnerability scan results; related security work.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q19", "job_id": "3699054996", "grade": 0, "reason": "Data center facilities operations.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q19", "job_id": "3699060413", "grade": 1, "reason": "IAM Saviynt development, a different security niche.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q19", "job_id": "3699084298", "grade": 1, "reason": "ISSM policy management role, different and senior.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q19", "job_id": "3699086427", "grade": 0, "reason": "QA/integration testing consultant.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q19", "job_id": "3749346212", "grade": 1, "reason": "Linux sysadmin with security ops, different core role.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q19", "job_id": "3749399900", "grade": 2, "reason": "Information assurance specialist in classified environments.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q19", "job_id": "3749903001", "grade": 2, "reason": "Security role supporting incident response; ISSO/ISSM level differs.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q19", "job_id": "3755583175", "grade": 1, "reason": "General IT management.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q19", "job_id": "3755587446", "grade": 2, "reason": "Network security engineer handling alerts and incidents.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q19", "job_id": "3756103926", "grade": 0, "reason": "Defense industrial base materials analyst.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q19", "job_id": "3756110291", "grade": 1, "reason": "GRC management, related but different and senior.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q19", "job_id": "3756113676", "grade": 2, "reason": "Information security analyst/engineer role.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q19", "job_id": "3757486042", "grade": 1, "reason": "Director of security services consultancy.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q19", "job_id": "3757489782", "grade": 3, "reason": "Cybersecurity specialist centered on Splunk.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q19", "job_id": "3757489895", "grade": 1, "reason": "Cloud security architect, senior and architectural.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q19", "job_id": "3757492229", "grade": 0, "reason": "Emerging technology intelligence research leadership.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q19", "job_id": "3757494424", "grade": 1, "reason": "IAM architecture specialty differs from SOC analysis.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q19", "job_id": "3757700865", "grade": 1, "reason": "Technical writer supporting a SOC, not an analyst role.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q19", "job_id": "3757705899", "grade": 0, "reason": "Clinical research compliance.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q19", "job_id": "3757915814", "grade": 3, "reason": "SOC security analyst role.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q20", "job_id": "3693049439", "grade": 1, "reason": "Full stack coding role.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q20", "job_id": "3693051916", "grade": 0, "reason": "BI developer lead.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q20", "job_id": "3693067744", "grade": 1, "reason": "Software engineer with some CI/CD tooling.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q20", "job_id": "3693072015", "grade": 2, "reason": "SRE with Terraform/Ansible/Prometheus but GCP-focused.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q20", "job_id": "3693073444", "grade": 1, "reason": "Video streaming software/infrastructure engineer.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q20", "job_id": "3693583824", "grade": 1, "reason": "Business applications lead.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q20", "job_id": "3693597481", "grade": 1, "reason": "Software development engineer.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q20", "job_id": "3694118692", "grade": 0, "reason": "Administrative grants assistant.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q20", "job_id": "3699053978", "grade": 0, "reason": "Bioinformatics scientist.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q20", "job_id": "3699060413", "grade": 0, "reason": "IAM Saviynt development.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q20", "job_id": "3701155920", "grade": 1, "reason": "Cloud data architecture/BI.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q20", "job_id": "3701196915", "grade": 1, "reason": "AWS application developer.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q20", "job_id": "3701316441", "grade": 2, "reason": "IT ops engineer with AWS, Linux, automation.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q20", "job_id": "3749340883", "grade": 2, "reason": "Cloud architect/engineer using Terraform on AWS/Azure.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q20", "job_id": "3749347419", "grade": 2, "reason": "Azure cloud infrastructure engineer with automation.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q20", "job_id": "3749351488", "grade": 1, "reason": "ML platform software engineering.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q20", "job_id": "3749351896", "grade": 1, "reason": "Product manager for MLOps.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q20", "job_id": "3749355608", "grade": 2, "reason": "Cloud architect with IaC and CI/CD, more senior/network heavy.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q20", "job_id": "3749386482", "grade": 0, "reason": "Aquarium biologist.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q20", "job_id": "3749398801", "grade": 1, "reason": "COTS infrastructure engineering, loosely related.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q20", "job_id": "3757405418", "grade": 3, "reason": "DevOps engineer building deployment automation.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q20", "job_id": "3757459768", "grade": 1, "reason": "Boomi integration architect.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q20", "job_id": "3757470425", "grade": 2, "reason": "AWS cloud operations SME.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q20", "job_id": "3757700106", "grade": 3, "reason": "DevOps with AWS, Terraform, Kubernetes, CI/CD.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q20", "job_id": "3757738099", "grade": 2, "reason": "Production engineering, closely related ops role.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q20", "job_id": "3757747246", "grade": 1, "reason": "Java/Python developer with some Kubernetes/Jenkins.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q20", "job_id": "3757915686", "grade": 2, "reason": "SRE with Kubernetes, storage focus.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q21", "job_id": "3692362963", "grade": 0, "reason": "Graphics programming engineer.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q21", "job_id": "3693047523", "grade": 0, "reason": "Finance middle office analyst.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q21", "job_id": "3693066737", "grade": 1, "reason": "Mobile app developer.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q21", "job_id": "3693590132", "grade": 3, "reason": "UX/product designer using Figma for mobile.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q21", "job_id": "3694102293", "grade": 1, "reason": "Game production artist, visual design.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q21", "job_id": "3694125223", "grade": 0, "reason": "Mechanical product design engineer.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q21", "job_id": "3694147694", "grade": 1, "reason": "Android developer collaborating with designers.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q21", "job_id": "3697324234", "grade": 0, "reason": "Full stack software engineer.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q21", "job_id": "3697386053", "grade": 0, "reason": "HR business partner.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q21", "job_id": "3697386606", "grade": 2, "reason": "Senior visual/product designer with Figma and design systems.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q21", "job_id": "3699062148", "grade": 0, "reason": "Architectural project designer.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q21", "job_id": "3699407235", "grade": 1, "reason": "Product manager, adjacent to design.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q21", "job_id": "3699410871", "grade": 3, "reason": "Product designer role.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q21", "job_id": "3699411468", "grade": 0, "reason": "Systems analyst.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q21", "job_id": "3701313295", "grade": 2, "reason": "UX designer with communications focus.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q21", "job_id": "3701314646", "grade": 1, "reason": "Frontend developer.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q21", "job_id": "3701315990", "grade": 0, "reason": "SharePoint developer.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q21", "job_id": "3755580893", "grade": 0, "reason": "Pharmacometrics programmer.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q21", "job_id": "3755590249", "grade": 0, "reason": "IT project manager.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q21", "job_id": "3755596214", "grade": 0, "reason": "ServiceNow technical consultant.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q21", "job_id": "3756110280", "grade": 0, "reason": "Engineering lead for game services.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q21", "job_id": "3756119153", "grade": 2, "reason": "UX research support role.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q21", "job_id": "3756162619", "grade": 2, "reason": "Staff product designer, more senior.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q21", "job_id": "3757431085", "grade": 3, "reason": "UX designer role.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q21", "job_id": "3757459692", "grade": 0, "reason": "Retail client advisor.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q21", "job_id": "3757463100", "grade": 0, "reason": "Portfolio manager in finance.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q21", "job_id": "3757493759", "grade": 0, "reason": "Machinist.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q21", "job_id": "3757702541", "grade": 0, "reason": "CAD/MEP designer.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q21", "job_id": "3757703000", "grade": 1, "reason": "Creative production/graphic design.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q21", "job_id": "3757745915", "grade": 2, "reason": "Product design manager, seniority higher.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q21", "job_id": "3757752184", "grade": 0, "reason": "Backend software engineer.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q21", "job_id": "3757933320", "grade": 0, "reason": "Copywriter.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q22", "job_id": "3693043732", "grade": 2, "reason": "Special education teacher; IEP experience relevant.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q22", "job_id": "3693072168", "grade": 0, "reason": "GIS analyst.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q22", "job_id": "3693075112", "grade": 0, "reason": "ETL developer.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q22", "job_id": "3697360902", "grade": 2, "reason": "Teacher for multi-grade transition classrooms.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q22", "job_id": "3699056305", "grade": 0, "reason": "Administrative program assistant.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q22", "job_id": "3699084107", "grade": 0, "reason": "Social work tutoring.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q22", "job_id": "3699097852", "grade": 2, "reason": "Classroom teacher at deaf school requiring ASL/special certification.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q22", "job_id": "3699400551", "grade": 1, "reason": "Spanish teacher, subject-specific.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q22", "job_id": "3701304934", "grade": 1, "reason": "Correctional high school teacher.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q22", "job_id": "3701317055", "grade": 1, "reason": "Dean of students, administrative leadership.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q22", "job_id": "3701365892", "grade": 0, "reason": "Healthcare assistant.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q22", "job_id": "3748840546", "grade": 0, "reason": "Education sales rep.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q22", "job_id": "3748843979", "grade": 2, "reason": "Teacher at K-secondary school.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q22", "job_id": "3749358475", "grade": 1, "reason": "School psychologist.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q22", "job_id": "3749359015", "grade": 1, "reason": "Preschool assistant teacher, lower level.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q22", "job_id": "3749905603", "grade": 2, "reason": "Special education teacher; IEP experience relevant.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q22", "job_id": "3755583673", "grade": 2, "reason": "Early childhood teacher, closely related.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q22", "job_id": "3755589299", "grade": 1, "reason": "University student support coordinator.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q22", "job_id": "3755595147", "grade": 1, "reason": "Language course creator.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q22", "job_id": "3756108519", "grade": 0, "reason": "Nurse.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q22", "job_id": "3757441267", "grade": 1, "reason": "Corporate instructional designer.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q22", "job_id": "3757460991", "grade": 1, "reason": "Youth education program manager.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q22", "job_id": "3757487593", "grade": 2, "reason": "ELL coordinator/coach in K-12.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q22", "job_id": "3757743207", "grade": 1, "reason": "Corporate learning solutions.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q22", "job_id": "3757745565", "grade": 1, "reason": "Educational assistant, lower-level support.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q22", "job_id": "3757914547", "grade": 0, "reason": "Sales director.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q22", "job_id": "3757921195", "grade": 1, "reason": "Volunteer online English teacher.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q23", "job_id": "3693044866", "grade": 0, "reason": "Employment attorney requires bar license.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q23", "job_id": "3693046159", "grade": 3, "reason": "Litigation legal assistant/paralegal.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q23", "job_id": "3693050447", "grade": 1, "reason": "Patent paralegal management.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q23", "job_id": "3693052268", "grade": 0, "reason": "Paramedic.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q23", "job_id": "3693068069", "grade": 1, "reason": "Trademark attorney.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q23", "job_id": "3693596832", "grade": 1, "reason": "Family law attorney.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q23", "job_id": "3693598675", "grade": 1, "reason": "Trust and estate attorney.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q23", "job_id": "3693598861", "grade": 0, "reason": "Regulatory submissions specialist.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q23", "job_id": "3693598900", "grade": 1, "reason": "Executive assistant with paralegal preference.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q23", "job_id": "3699054938", "grade": 1, "reason": "Construction attorney.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q23", "job_id": "3701156562", "grade": 0, "reason": "Law firm bookkeeper.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q23", "job_id": "3701321432", "grade": 2, "reason": "Corporate paralegal, different specialty.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q23", "job_id": "3748851000", "grade": 2, "reason": "In-house corporate paralegal.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q23", "job_id": "3755590443", "grade": 1, "reason": "Insurance defense counsel.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q23", "job_id": "3756109907", "grade": 1, "reason": "Legal assistant doing eligibility work.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q23", "job_id": "3756119411", "grade": 1, "reason": "Law office administrative assistant.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q23", "job_id": "3756131135", "grade": 1, "reason": "Attorney role requiring bar.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q23", "job_id": "3757448892", "grade": 3, "reason": "Litigation paralegal.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q23", "job_id": "3757460895", "grade": 1, "reason": "Litigation associate attorney.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q23", "job_id": "3757461831", "grade": 1, "reason": "Government attorney.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q23", "job_id": "3757467313", "grade": 1, "reason": "Construction litigation attorney.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q23", "job_id": "3757491206", "grade": 0, "reason": "Medical physicist.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q23", "job_id": "3757492475", "grade": 2, "reason": "Insurance defense litigation legal assistant.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q23", "job_id": "3757702736", "grade": 1, "reason": "Associate attorney.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q23", "job_id": "3757722315", "grade": 1, "reason": "Court operations manager.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q24", "job_id": "3693042937", "grade": 2, "reason": "C-suite EA requiring 10-15 years.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q24", "job_id": "3693045847", "grade": 2, "reason": "Executive admin assistant with financial reporting focus.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q24", "job_id": "3693049865", "grade": 1, "reason": "Administrative and technical support specialist.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q24", "job_id": "3693055053", "grade": 0, "reason": "CFO.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q24", "job_id": "3693064588", "grade": 1, "reason": "Chief of staff, different senior role.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q24", "job_id": "3693586475", "grade": 0, "reason": "Presales intern.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q24", "job_id": "3693598900", "grade": 2, "reason": "Executive assistant with broader admin/marketing duties.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q24", "job_id": "3694101958", "grade": 3, "reason": "EA to co-founder.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q24", "job_id": "3694103512", "grade": 3, "reason": "EA to CEO/COO including board liaison.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q24", "job_id": "3694103513", "grade": 3, "reason": "EA with calendar, travel, expenses.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q24", "job_id": "3694106205", "grade": 3, "reason": "Executive/personal assistant with complex calendar and travel.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q24", "job_id": "3694107207", "grade": 0, "reason": "HVAC assistant project manager.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q24", "job_id": "3694118692", "grade": 1, "reason": "Administrative grants assistant.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q24", "job_id": "3697317471", "grade": 1, "reason": "HR assistant.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q24", "job_id": "3697359796", "grade": 3, "reason": "EA to CEO.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q24", "job_id": "3697360293", "grade": 3, "reason": "EA supporting senior executives.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q24", "job_id": "3697385727", "grade": 0, "reason": "Enterprise sales.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q24", "job_id": "3697388363", "grade": 0, "reason": "Strategy manager.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q24", "job_id": "3699053978", "grade": 0, "reason": "Bioinformatics scientist.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q24", "job_id": "3699056305", "grade": 2, "reason": "Program assistant managing calendars and admin.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q24", "job_id": "3699419265", "grade": 2, "reason": "Executive administrative services manager.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q24", "job_id": "3749341834", "grade": 2, "reason": "Personal assistant/household manager.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q24", "job_id": "3749346273", "grade": 1, "reason": "Administrative support specialist.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q24", "job_id": "3749351529", "grade": 0, "reason": "VP of operations.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q24", "job_id": "3755577928", "grade": 1, "reason": "Entry-level office admin/receptionist.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q24", "job_id": "3755580242", "grade": 0, "reason": "Executive director.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q24", "job_id": "3757448344", "grade": 3, "reason": "Executive assistant role.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q24", "job_id": "3757462045", "grade": 0, "reason": "Controller.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q24", "job_id": "3757727811", "grade": 3, "reason": "Executive assistant in investment banking.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q25", "job_id": "3693051781", "grade": 1, "reason": "Host role is far below a restaurant GM.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q25", "job_id": "3693067884", "grade": 1, "reason": "Sous chef is a culinary role, not restaurant management.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q25", "job_id": "3694102577", "grade": 3, "reason": "Restaurant manager; direct match.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q25", "job_id": "3694110901", "grade": 1, "reason": "Entry-level barista role.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q25", "job_id": "3697366117", "grade": 0, "reason": "CDL truck driver.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q25", "job_id": "3697391734", "grade": 0, "reason": "Software account manager/sales role.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q25", "job_id": "3698002088", "grade": 1, "reason": "Convenience store assistant manager; transferable operations skills.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q25", "job_id": "3699051903", "grade": 1, "reason": "Hospital cook; related food service but not a management role.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q25", "job_id": "3699054572", "grade": 2, "reason": "Restaurant manager supporting the leader; closely related.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q25", "job_id": "3699057129", "grade": 1, "reason": "Entry-level restaurant crew role.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q25", "job_id": "3699073862", "grade": 0, "reason": "Clinical assistant, healthcare occupation.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q25", "job_id": "3699085616", "grade": 2, "reason": "FOH/dining operations manager is closely related restaurant management.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q25", "job_id": "3699412470", "grade": 1, "reason": "Executive chef in healthcare; culinary role.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q25", "job_id": "3700543608", "grade": 1, "reason": "Auto parts store GM; transferable management, different industry.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q25", "job_id": "3701132802", "grade": 1, "reason": "Entry-level kitchen aide; related industry only.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q25", "job_id": "3701304087", "grade": 0, "reason": "Manufacturing materials manager, different occupation.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q25", "job_id": "3701314394", "grade": 1, "reason": "Executive chef needs culinary credentials the GM lacks.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q25", "job_id": "3748842300", "grade": 1, "reason": "Customer service manager; transferable people management only.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q25", "job_id": "3755586533", "grade": 2, "reason": "Restaurant AGM; same occupation one level below.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q25", "job_id": "3755589302", "grade": 3, "reason": "Restaurant general manager; direct match.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q25", "job_id": "3756103923", "grade": 1, "reason": "Foodservice store department lead; marginal.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q25", "job_id": "3756120320", "grade": 2, "reason": "Hospitality/wine property GM; related management with wine knowledge needed.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q25", "job_id": "3756132663", "grade": 2, "reason": "Assistant restaurant manager; same occupation, lower level.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q25", "job_id": "3756142786", "grade": 0, "reason": "Healthcare physician services director.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q25", "job_id": "3757395639", "grade": 2, "reason": "Restaurant supervisor; same field at a lower level.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q25", "job_id": "3757459969", "grade": 1, "reason": "Executive banquet chef requires culinary background.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q25", "job_id": "3757460180", "grade": 1, "reason": "Line cook role in food service; GM would not target it.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q25", "job_id": "3757473504", "grade": 1, "reason": "Corrections cook supervisor; culinary role.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q25", "job_id": "3757481079", "grade": 2, "reason": "Food service manager in healthcare; closely related.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q25", "job_id": "3757484406", "grade": 1, "reason": "Chef de cuisine requires culinary leadership, not FOH management.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q25", "job_id": "3757487378", "grade": 1, "reason": "Pet hotel GM; transferable management in different industry.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q26", "job_id": "3693041918", "grade": 2, "reason": "Assistant store manager in apparel retail.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q26", "job_id": "3693044478", "grade": 2, "reason": "Old Navy assistant GM; retail store leadership slightly below.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q26", "job_id": "3693050823", "grade": 1, "reason": "Vendor merchandising/buying role, not store management.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q26", "job_id": "3694103246", "grade": 1, "reason": "Ecommerce regional P&L GM; transferable but different.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q26", "job_id": "3694112496", "grade": 1, "reason": "Retail sales associate; entry-level.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q26", "job_id": "3694115136", "grade": 1, "reason": "Retail sales associate; entry-level.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q26", "job_id": "3697351548", "grade": 2, "reason": "Retail assistant store manager; same field, lower level.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q26", "job_id": "3697356674", "grade": 1, "reason": "Inside sales manager; transferable leadership.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q26", "job_id": "3697361002", "grade": 0, "reason": "Telecom client services manager.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q26", "job_id": "3697385537", "grade": 1, "reason": "Stocking team lead; junior retail role.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q26", "job_id": "3697388674", "grade": 1, "reason": "In-store sales/design specialist; not management.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q26", "job_id": "3697395971", "grade": 2, "reason": "Assistant store manager; closely related.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q26", "job_id": "3697397763", "grade": 2, "reason": "Assistant store manager; closely related.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q26", "job_id": "3699407708", "grade": 1, "reason": "Regional asset protection specialist role.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q26", "job_id": "3700543608", "grade": 3, "reason": "Retail store GM owning sales, staff and inventory.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q26", "job_id": "3701308251", "grade": 1, "reason": "Property manager; transferable management only.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q26", "job_id": "3701318368", "grade": 0, "reason": "B2B sales account executive.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q26", "job_id": "3701321208", "grade": 0, "reason": "Hotel sales and marketing director.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q26", "job_id": "3749381950", "grade": 3, "reason": "Wireless retail store manager; direct match.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q26", "job_id": "3749385905", "grade": 1, "reason": "Field sales rep for retail accounts; different role.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q26", "job_id": "3754513065", "grade": 3, "reason": "Retail store manager with sales, visual and inventory ownership.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q26", "job_id": "3755592408", "grade": 0, "reason": "Entry-level marketing/sales rep.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q26", "job_id": "3756107464", "grade": 1, "reason": "Loss prevention associate; entry-level.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q26", "job_id": "3756110735", "grade": 1, "reason": "Key holder is a junior retail leadership role.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q26", "job_id": "3756111047", "grade": 1, "reason": "Loss prevention associate; far below store manager.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q26", "job_id": "3756168152", "grade": 2, "reason": "Assistant store manager; closely related.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q26", "job_id": "3757456250", "grade": 0, "reason": "Manufacturing continuous improvement leader.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q26", "job_id": "3757456886", "grade": 0, "reason": "Real estate sales agent.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q26", "job_id": "3757469322", "grade": 1, "reason": "Retail sales associate; entry-level.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q26", "job_id": "3757476004", "grade": 0, "reason": "Franchise sales director, different occupation.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q26", "job_id": "3757486679", "grade": 0, "reason": "B2B SaaS sales manager.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q26", "job_id": "3757738439", "grade": 1, "reason": "Retail sales leader/LOD; junior to store manager.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q27", "job_id": "3693046566", "grade": 3, "reason": "Certified medical assistant role; direct match.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q27", "job_id": "3693587136", "grade": 1, "reason": "NP/PA requires advanced licensure.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q27", "job_id": "3694101441", "grade": 2, "reason": "Medical scheduling/triage call center; related.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q27", "job_id": "3694113960", "grade": 1, "reason": "Posting describes RN ER role requiring licensure.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q27", "job_id": "3694119288", "grade": 1, "reason": "Non-clinical unit clerk; related but not targeted.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q27", "job_id": "3697365348", "grade": 0, "reason": "Lab research assistant, different occupation.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q27", "job_id": "3697387337", "grade": 1, "reason": "Requires LVN license.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q27", "job_id": "3699073862", "grade": 3, "reason": "Clinical medical assisting with lab collections; direct match.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q27", "job_id": "3699080343", "grade": 3, "reason": "Medical assistant; direct match.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q27", "job_id": "3699089216", "grade": 3, "reason": "Medical assistant role matching CMA skills.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q27", "job_id": "3699418012", "grade": 3, "reason": "Certified medical assistant; direct match.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q27", "job_id": "3699418338", "grade": 1, "reason": "CRNA requires anesthesia nursing credential.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q27", "job_id": "3701326138", "grade": 1, "reason": "Requires RN license.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q27", "job_id": "3701365892", "grade": 2, "reason": "Hospital healthcare assistant; related patient care role.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q27", "job_id": "3748837719", "grade": 1, "reason": "Physician assistant requires PA license.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q27", "job_id": "3749341834", "grade": 0, "reason": "Household personal assistant.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q27", "job_id": "3749902958", "grade": 1, "reason": "Home care aide; related but different role.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q27", "job_id": "3756112042", "grade": 1, "reason": "Requires RN license.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q27", "job_id": "3756113352", "grade": 1, "reason": "CNA role needs different certification.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q27", "job_id": "3756149215", "grade": 1, "reason": "Family NP requires advanced licensure.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q27", "job_id": "3756789280", "grade": 2, "reason": "Nursing technical assistant; related patient care.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q27", "job_id": "3756904844", "grade": 1, "reason": "IR technologist requires radiology credential.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q27", "job_id": "3757409737", "grade": 2, "reason": "Phlebotomist; uses blood-draw skill, closely related.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q27", "job_id": "3757423346", "grade": 2, "reason": "Research assistant with phlebotomy and assessments; overlapping skills.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q27", "job_id": "3757726438", "grade": 2, "reason": "Phlebotomist; closely related clinical skill.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q27", "job_id": "3757734476", "grade": 1, "reason": "Nurse practitioner requires advanced licensure.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q27", "job_id": "3757745565", "grade": 0, "reason": "Special education assistant.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q27", "job_id": "3757786080", "grade": 1, "reason": "Travel RN requires nursing license.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q27", "job_id": "3757911560", "grade": 1, "reason": "Nurse practitioner requires advanced licensure.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q28", "job_id": "3693045304", "grade": 2, "reason": "Materials planning/forecasting program manager.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q28", "job_id": "3693053544", "grade": 2, "reason": "Demand forecasting analyst; closely related.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q28", "job_id": "3693057265", "grade": 1, "reason": "Sales compensation analyst; Excel skills transferable.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q28", "job_id": "3693072237", "grade": 2, "reason": "Buyer/planner; closely related.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q28", "job_id": "3693073135", "grade": 0, "reason": "Accounting operations PMO manager.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q28", "job_id": "3694112469", "grade": 1, "reason": "SAP IBP QA tester; different occupation.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q28", "job_id": "3697385425", "grade": 2, "reason": "Supply chain manager; related, more senior.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q28", "job_id": "3697391462", "grade": 0, "reason": "Substation engineer.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q28", "job_id": "3697393859", "grade": 1, "reason": "Credit services business analyst.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q28", "job_id": "3697395737", "grade": 3, "reason": "Supply chain data analyst for supply/demand metrics.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q28", "job_id": "3701196862", "grade": 2, "reason": "Buyer/planner with inventory and supplier focus.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q28", "job_id": "3701199849", "grade": 0, "reason": "IT production support business analyst.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q28", "job_id": "3701327313", "grade": 0, "reason": "Healthcare revenue cycle analytics.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q28", "job_id": "3701357813", "grade": 0, "reason": "Manufacturing engineering internship for former interns.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q28", "job_id": "3721930103", "grade": 0, "reason": "ERP accounting consultant.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q28", "job_id": "3749356333", "grade": 0, "reason": "HVDC plant engineering.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q28", "job_id": "3754501739", "grade": 2, "reason": "Supply chain/procurement specialist; related.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q28", "job_id": "3754503506", "grade": 1, "reason": "BI analytics engineer; transferable tools.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q28", "job_id": "3754510129", "grade": 1, "reason": "Director of tech project management in logistics.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q28", "job_id": "3755560730", "grade": 1, "reason": "SAP MM/PP systems analyst; IT role.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q28", "job_id": "3755578629", "grade": 1, "reason": "SAP functional deployment consultant; different role.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q28", "job_id": "3756118164", "grade": 0, "reason": "Utility transmission business analyst.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q28", "job_id": "3756132451", "grade": 2, "reason": "Procurement analyst; related supply chain role.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q28", "job_id": "3756511767", "grade": 1, "reason": "Finance role in a distribution setting.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q28", "job_id": "3757438676", "grade": 1, "reason": "Generic business data analyst.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q28", "job_id": "3757450341", "grade": 3, "reason": "Supply chain analyst with SIOP reporting.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q28", "job_id": "3757484496", "grade": 3, "reason": "Supply chain analyst doing inventory and demand planning.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q28", "job_id": "3757490074", "grade": 2, "reason": "Production/material planner; closely related.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q28", "job_id": "3757490782", "grade": 1, "reason": "Financial analyst supporting supply chain finance.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q28", "job_id": "3757498308", "grade": 1, "reason": "Warehouse operations manager.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q28", "job_id": "3757733291", "grade": 1, "reason": "Warehouse associate; related field, lower role.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q28", "job_id": "3757749299", "grade": 1, "reason": "Fulfillment operations manager.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q29", "job_id": "3691795980", "grade": 1, "reason": "Data engineer building pipelines.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q29", "job_id": "3693044376", "grade": 1, "reason": "Healthcare BA needing 3 years industry experience.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q29", "job_id": "3693044380", "grade": 1, "reason": "Senior pricing analyst; too senior.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q29", "job_id": "3693045413", "grade": 1, "reason": "Senior BI engineer.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q29", "job_id": "3693045586", "grade": 0, "reason": "Debt resolution sales rep.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q29", "job_id": "3693047420", "grade": 1, "reason": "Senior financial analyst.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q29", "job_id": "3693047523", "grade": 1, "reason": "Crypto asset middle office analyst.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q29", "job_id": "3693048947", "grade": 2, "reason": "Project reporting role using Power BI/Tableau.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q29", "job_id": "3693053065", "grade": 1, "reason": "Salesforce BA requiring 10 years.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q29", "job_id": "3693053544", "grade": 1, "reason": "Senior analyst; too senior for a new grad.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q29", "job_id": "3693057265", "grade": 1, "reason": "Mid-senior sales compensation analyst.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q29", "job_id": "3693072168", "grade": 1, "reason": "GIS analyst needing GIS experience.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q29", "job_id": "3693073138", "grade": 1, "reason": "HR systems support analyst.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q29", "job_id": "3693074444", "grade": 1, "reason": "Wealth management internship.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q29", "job_id": "3693598802", "grade": 1, "reason": "Treasury ALM analyst needing banking experience.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q29", "job_id": "3694103741", "grade": 1, "reason": "Real estate operations analyst needing 4+ years.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q29", "job_id": "3697353487", "grade": 2, "reason": "Data/reporting analyst; related, seniority may differ.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q29", "job_id": "3697375808", "grade": 0, "reason": "Administrative career office internship.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q29", "job_id": "3697393859", "grade": 1, "reason": "Mid-senior credit analytics BA.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q29", "job_id": "3701327313", "grade": 1, "reason": "Senior SQL/SAS analytics consultant needing domain expertise.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q29", "job_id": "3749345352", "grade": 1, "reason": "Regulatory reporting analyst needing accounting background.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q29", "job_id": "3749350187", "grade": 1, "reason": "IT help desk support.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q29", "job_id": "3749352197", "grade": 1, "reason": "Mid-level healthcare BA with 5+ years.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q29", "job_id": "3749359045", "grade": 1, "reason": "Ecommerce merchandising internship.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q29", "job_id": "3749360141", "grade": 1, "reason": "Senior data scientist requiring 6-10 years.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q29", "job_id": "3754503506", "grade": 3, "reason": "Entry-level analytics role with SQL and Power BI reporting.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q29", "job_id": "3755585447", "grade": 2, "reason": "Data analyst in market surveillance.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q29", "job_id": "3755589986", "grade": 2, "reason": "Clinical/business data analyst building reports.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q29", "job_id": "3757438676", "grade": 2, "reason": "Associate business/data analyst role.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q29", "job_id": "3757450341", "grade": 2, "reason": "Associate supply chain analyst building dashboards.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q29", "job_id": "3757459861", "grade": 1, "reason": "Accounting/actuarial internship.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q29", "job_id": "3757485222", "grade": 1, "reason": "Senior data architect.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q29", "job_id": "3757493016", "grade": 2, "reason": "Data analytics dashboards role but wants 3+ years.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q29", "job_id": "3757495991", "grade": 0, "reason": "Electrical inspector.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q30", "job_id": "3693043976", "grade": 1, "reason": "RPA architect.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q30", "job_id": "3693047326", "grade": 0, "reason": "CRM marketing automation.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q30", "job_id": "3693049543", "grade": 0, "reason": "Dietitian.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q30", "job_id": "3693050823", "grade": 0, "reason": "Flooring merchandising/buying.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q30", "job_id": "3693073135", "grade": 1, "reason": "Accounting ops program manager.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q30", "job_id": "3694105784", "grade": 1, "reason": "Agile IT business analyst writing user stories.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q30", "job_id": "3697324234", "grade": 0, "reason": "Software engineer.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q30", "job_id": "3697339958", "grade": 1, "reason": "AI/ML implementation business analyst.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q30", "job_id": "3699404512", "grade": 0, "reason": "Commodity wood product trading role.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q30", "job_id": "3699406899", "grade": 1, "reason": "Accessibility testing analyst.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q30", "job_id": "3699407235", "grade": 2, "reason": "Growth PM for mobile game; related.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q30", "job_id": "3699411468", "grade": 1, "reason": "Systems analyst writing requirements.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q30", "job_id": "3701310207", "grade": 1, "reason": "Product marketing director.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q30", "job_id": "3749342413", "grade": 1, "reason": "Hardware antenna product marketing role.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q30", "job_id": "3749347767", "grade": 0, "reason": "Marketing account sales.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q30", "job_id": "3749351896", "grade": 3, "reason": "Senior PM owning roadmap on a B2B platform.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q30", "job_id": "3749375218", "grade": 0, "reason": "Field marketing manager.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q30", "job_id": "3749916461", "grade": 1, "reason": "Project manager supporting a product team.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q30", "job_id": "3754761827", "grade": 0, "reason": "Fullstack software engineer.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q30", "job_id": "3756100793", "grade": 0, "reason": "Marketing manager.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q30", "job_id": "3756109281", "grade": 0, "reason": "CRM/customer service manager.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q30", "job_id": "3756125989", "grade": 1, "reason": "Product marketing manager.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q30", "job_id": "3756134216", "grade": 2, "reason": "Product manager in autonomy; different domain.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q30", "job_id": "3756154755", "grade": 1, "reason": "Revenue operations analytics.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q30", "job_id": "3757463718", "grade": 1, "reason": "Scrum master; agile adjacent.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q30", "job_id": "3757464828", "grade": 1, "reason": "Software QA analyst.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q30", "job_id": "3757486679", "grade": 0, "reason": "SaaS sales manager.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q30", "job_id": "3757490466", "grade": 0, "reason": "iOS software engineer.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q30", "job_id": "3757712233", "grade": 0, "reason": "Media production head.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q30", "job_id": "3757731242", "grade": 2, "reason": "Director of product management; more senior, specific domain.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q30", "job_id": "3757733640", "grade": 1, "reason": "Hardware product manager; different product type.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q30", "job_id": "3757738099", "grade": 0, "reason": "Production engineer.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q30", "job_id": "3757745915", "grade": 1, "reason": "Product design manager.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q30", "job_id": "3757911733", "grade": 3, "reason": "Senior PM for customer platforms; direct match.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}
+{"query_id": "q30", "job_id": "3757913058", "grade": 1, "reason": "Technical enterprise architect role.", "judge": "claude-opus-5-5 (Claude Code subagent, same rubric)"}

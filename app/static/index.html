@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Resume Job Matcher</title>
+<style>
+  :root { --bg:#f7f7f5; --card:#fff; --ink:#1d1d1b; --muted:#6b6b66; --line:#e4e4df; --a:#8a5a00; --b:#1f5fbf; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#151514; --card:#1f1f1d; --ink:#ececea; --muted:#9a9a94; --line:#33332f; --a:#e0a940; --b:#6aa0ff; } }
+  * { box-sizing:border-box } body { margin:0; font:15px/1.5 system-ui,-apple-system,sans-serif; background:var(--bg); color:var(--ink); }
+  main { max-width:1100px; margin:0 auto; padding:24px 16px 48px; }
+  h1 { font-size:22px; margin:0 0 4px } p.sub { color:var(--muted); margin:0 0 16px }
+  textarea { width:100%; min-height:130px; padding:12px; border:1px solid var(--line); border-radius:8px; background:var(--card); color:var(--ink); font:inherit; }
+  .row { display:flex; gap:8px; align-items:center; margin:8px 0 20px; flex-wrap:wrap }
+  button { padding:9px 16px; border:0; border-radius:8px; background:var(--ink); color:var(--bg); font:inherit; cursor:pointer }
+  select { padding:8px; border-radius:8px; border:1px solid var(--line); background:var(--card); color:var(--ink) }
+  .cols { display:grid; grid-template-columns:1fr 1fr; gap:16px } @media (max-width:760px) { .cols { grid-template-columns:1fr } }
+  h2 { font-size:15px; margin:0 0 8px } h2.b { color:var(--b) } h2.a { color:var(--a) }
+  ol { margin:0; padding:0; list-style:none; counter-reset:r }
+  li { background:var(--card); border:1px solid var(--line); border-radius:8px; padding:10px 12px; margin-bottom:8px; counter-increment:r }
+  li .t { font-weight:600 } li .t::before { content:counter(r) ". "; color:var(--muted) }
+  li .m { color:var(--muted); font-size:13px } li .s { font-size:13px; margin-top:4px; overflow-wrap:anywhere }
+</style>
+</head>
+<body>
+<main>
+  <h1>Resume → job matching</h1>
+  <p class="sub">Paste a resume summary. Left: two-tower semantic ranker (Variant B). Right: BM25 keyword baseline (Variant A). Corpus: 1,500 LinkedIn postings.</p>
+  <textarea id="resume" placeholder="e.g. Registered nurse with 6 years in med-surg and telemetry, BLS/ACLS certified…"></textarea>
+  <div class="row">
+    <button id="go">Find matches</button>
+    <select id="example"><option value="">Load an example…</option></select>
+    <span id="status" class="m"></span>
+  </div>
+  <div class="cols">
+    <section><h2 class="b">B · Two-tower (semantic)</h2><ol id="two_tower"></ol></section>
+    <section><h2 class="a">A · BM25 (keyword)</h2><ol id="bm25"></ol></section>
+  </div>
+</main>
+<script>
+const examples = {
+  "Nurse": "Registered Nurse with BSN and 6 years in medical-surgical and telemetry units. BLS and ACLS certified, experienced with Epic charting and patient education.",
+  "Data scientist": "Data scientist with 4 years building churn and forecasting models in Python and scikit-learn, designing A/B tests and writing SQL in Snowflake.",
+  "Truck driver": "Class A CDL holder with 5 years over-the-road experience, clean MVR, hazmat endorsement, ELD logs and DOT compliance.",
+  "Career changer": "Former high school teacher moving into instructional design: built online courses, wrote training materials and used an LMS to track learner progress."
+};
+const sel = document.getElementById("example");
+for (const k of Object.keys(examples)) sel.add(new Option(k, k));
+sel.onchange = () => { if (sel.value) document.getElementById("resume").value = examples[sel.value]; };
+function render(id, hits) {
+  const ol = document.getElementById(id); ol.replaceChildren();
+  for (const h of hits) {
+    const li = document.createElement("li");
+    const t = document.createElement("div"); t.className = "t"; t.textContent = h.title;
+    const m = document.createElement("div"); m.className = "m";
+    m.textContent = [h.location, h.experience_level, "score " + h.score].filter(Boolean).join(" · ");
+    const s = document.createElement("div"); s.className = "s"; s.textContent = h.snippet + "…";
+    li.append(t, m, s); ol.append(li);
+  }
+}
+document.getElementById("go").onclick = async () => {
+  const resume = document.getElementById("resume").value.trim();
+  const st = document.getElementById("status");
+  if (resume.length < 20) { st.textContent = "Paste at least a sentence or two."; return; }
+  st.textContent = "Ranking…";
+  try {
+    const r = await fetch("api/match", { method:"POST", headers:{"Content-Type":"application/json"}, body: JSON.stringify({ resume, k: 10 }) });
+    if (!r.ok) throw new Error(await r.text());
+    const data = await r.json();
+    render("two_tower", data.two_tower); render("bm25", data.bm25); st.textContent = "";
+  } catch (e) { st.textContent = "Error: " + e.message; }
+};
+</script>
+</body>
+</html>
