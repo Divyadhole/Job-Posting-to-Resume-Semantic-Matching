@@ -10,20 +10,25 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 
 from jobmatch import paths  # noqa: E402
 from jobmatch.judge import build_pool  # noqa: E402
-from jobmatch.systems import load_corpus, load_queries, load_systems, run_all  # noqa: E402
+from jobmatch.systems import add_hybrids, load_corpus, load_queries, load_systems, run_all  # noqa: E402
 
 
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--depth", type=int, default=15)
+    ap.add_argument("--split", default="dev")
+    ap.add_argument("--pool-hybrids", action="store_true", help="also pool the hybrids' top results")
     args = ap.parse_args()
 
-    corpus, queries = load_corpus(), load_queries()
+    sp = paths.split_paths(args.split)
+    corpus, queries = load_corpus(), load_queries(args.split)
     runs = run_all(load_systems(corpus), corpus, queries)
-    (paths.REPORTS / "runs.json").write_text(json.dumps(runs))
-    pool = build_pool(runs, args.depth)
-    paths.POOL.parent.mkdir(parents=True, exist_ok=True)
-    with paths.POOL.open("w") as f:
+    sp["reports"].mkdir(parents=True, exist_ok=True)
+    (sp["reports"] / "runs.json").write_text(json.dumps(runs))
+    pool_runs = add_hybrids(dict(runs)) if args.pool_hybrids else runs
+    pool = build_pool(pool_runs, args.depth)
+    sp["pool"].parent.mkdir(parents=True, exist_ok=True)
+    with sp["pool"].open("w") as f:
         for qid, jids in pool.items():
             for jid in jids:
                 f.write(json.dumps({"query_id": qid, "job_id": jid}) + "\n")

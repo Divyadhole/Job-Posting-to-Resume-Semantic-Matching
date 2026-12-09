@@ -1,10 +1,10 @@
-# A/B results: BM25 (A) vs. two-tower (B)
+# A/B results (dev split): BM25 (A) vs. two-tower (B)
 
 30 resume queries, 920 judged (resume, posting) pairs, 312 graded relevant (>= 2).
 
 Confirmatory comparison is A vs. B. Hybrid rows are exploratory (defined after seeing A vs. B).
 
-| Metric | A: BM25 | B: two-tower | MiniLM zero-shot | Hybrid BM25+two-tower* | Hybrid BM25+MiniLM* |
+| Metric | A: BM25 | B: two-tower | MiniLM zero-shot | Hybrid BM25+two-tower | Hybrid BM25+MiniLM |
 |---|---|---|---|---|---|
 | recall@10 | 0.574 | 0.501 | 0.539 | 0.615 | 0.651 |
 | ndcg@10 | 0.718 | 0.629 | 0.656 | 0.776 | 0.764 |
